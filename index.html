@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>three-leaks: what did your scene leave on the GPU?</title>
+  <meta name="description" content="A lantern shop that restocks every second. Switch dispose() off and watch the memory climb, and three-leaks say why.">
+  <link rel="stylesheet" href="demo/style.css">
+  <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.188.0/build/three.module.js" } }</script>
+</head>
+<body>
+  <canvas id="view" aria-label="Paper lanterns floating in the dark"></canvas>
+  <main>
+    <h1>three-leaks</h1>
+    <p>New lanterns every second. The old ones are taken out of the scene.</p>
+    <label><input id="dispose" type="checkbox"> and disposed</label>
+    <dl><div><dt>in the scene</dt><dd id="used"></dd></div><div><dt>on the GPU</dt><dd id="held"></dd></div></dl>
+    <pre id="said" aria-live="polite"></pre>
+    <p class="foot"><button id="clean" type="button">Clean up</button> <a href="https://github.com/waji200/three-leaks">Use it in your app</a></p>
+  </main>
+  <script type="module" src="demo/lanterns.js"></script>
+</body>
+</html>

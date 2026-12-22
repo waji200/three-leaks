@@ -1,0 +1,47 @@
+{
+  "name": "three-leaks",
+  "version": "0.1.0",
+  "description": "Finds the geometries, materials and textures that your Three.js scene left on the GPU.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "threejs",
+    "react-three-fiber",
+    "memory-leak",
+    "dispose",
+    "webgl",
+    "gpu"
+  ],
+  "author": "Wajahat Baig (https://github.com/waji200)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waji200/three-leaks.git"
+  },
+  "bugs": "https://github.com/waji200/three-leaks/issues",
+  "homepage": "https://github.com/waji200/three-leaks#readme",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/three": "^0.188.0",
+    "three": "^0.188.0",
+    "typescript": "^5.9.0"
+  },
+  "peerDependencies": {
+    "three": ">=0.150"
+  }
+}
