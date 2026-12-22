@@ -34,7 +34,7 @@
     "url": "git+https://github.com/waji200/three-leaks.git"
   },
   "bugs": "https://github.com/waji200/three-leaks/issues",
-  "homepage": "https://github.com/waji200/three-leaks#readme",
+  "homepage": "https://waji200.github.io/three-leaks/",
   "devDependencies": {
     "@types/node": "^22.0.0",
     "@types/three": "^0.188.0",
